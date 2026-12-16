@@ -3,7 +3,7 @@
 
 package:
   name: r-qualv
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e60825afab3de2b1cb257c55dfc380d1448962e429df180b2add104752771827
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
